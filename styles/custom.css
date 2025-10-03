@@ -1,0 +1,32 @@
+/* Sidebar buttons: flat, modern look */
+section[data-testid="stSidebar"] button {
+    border-radius: 0px !important;  /* smooth corners */
+    padding: 6px 12px !important;   /* consistent padding */
+    margin: 0 !important;           /* remove gaps */
+}
+
+/* Active button highlight */
+section[data-testid="stSidebar"] button[kind="primary"] {
+    color: #ffffff !important;
+}
+
+/* Remove spacing between chat + delete buttons */
+div[data-testid="stHorizontalBlock"] > div {
+    padding-right: 0 !important;
+    padding-left: 0 !important;
+    margin-right: 0 !important;
+    margin-left: 0 !important;
+}
+
+/* Make delete button stand out */
+section[data-testid="stSidebar"] button[title="X"],
+section[data-testid="stSidebar"] button:has-text("X") {
+    background-color: #b30000 !important;  /* red for delete */
+    color: white !important;
+    border-radius: 0 6px 6px 0 !important; /* only right corners rounded */
+}
+
+/* Chat title button (left) */
+section[data-testid="stSidebar"] button:not(:has-text("X")) {
+    border-radius: 6px 0 0 6px !important; /* only left corners rounded */
+}
